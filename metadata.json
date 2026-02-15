@@ -1,0 +1,7 @@
+{
+  "name": "HoyMeComo: What to Cook Today",
+  "description": "A playful, mobile-first recipe discovery app that matches your exact macro targets using AI-powered search grounding and beautiful data visualizations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
